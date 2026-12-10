@@ -521,7 +521,7 @@ export default function AdminNewProductPage() {
                 Add new product
               </h1>
               <p className="text-xs sm:text-sm text-slate-500">
-                Upload images to Supabase and create a product listing for Ecommerce Store.
+                Upload images to Supabase and create a product listing for ZB Store.
               </p>
             </div>
           </div>

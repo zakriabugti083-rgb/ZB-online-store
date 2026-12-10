@@ -74,17 +74,14 @@ export default function AboutPage() {
               variants={cardVariant}
               className="mb-3 text-3xl font-extrabold tracking-tight text-slate-900"
             >
-              About <span className="text-slate-900">Ecommerce Store</span>
+              About <span className="text-slate-900">ZB Store</span>
             </motion.h1>
 
             <motion.p
               variants={cardVariant}
               className="max-w-2xl text-sm text-slate-600 sm:text-base"
             >
-              Ecommerce Store is a Pakistan-based brand focused on stylish, practical
-              bags for everyday life — office, university, travel, and daily
-              carry. We keep it simple: clean designs, trusted delivery, and
-              clear support.
+              ZB Store is a Pakistan-based store for practical travel essentials. Our men's grey passport travel wallet keeps passports, cards, and travel documents organized with a secure elastic closure and multiple interior slots.
             </motion.p>
 
             <div className="mt-6 grid gap-6 md:grid-cols-3 lg:grid-cols-1">
@@ -92,14 +89,14 @@ export default function AboutPage() {
                 {
                   icon: <FaSearch className="h-4 w-4 text-emerald-700" />,
                   label: "Selection",
-                  title: "Bags chosen with purpose",
-                  body: "We don’t dump random inventory. We list bags people actually use — backpacks, handbags, crossbody, travel and daily-carry styles.",
+                  title: "Men's passport travel wallet",
+                  body: "Keep a passport, cards, and travel documents together in one compact grey wallet with multiple interior slots and an elastic closure.",
                 },
                 {
                   icon: <FaTruck className="h-4 w-4 text-emerald-700" />,
                   label: "Delivery",
                   title: "Packed & shipped with care",
-                  body: "We pack your bag properly and dispatch through courier with updates. We keep communication clear so you’re never confused.",
+                  body: "We pack each wallet carefully and send clear delivery updates, so you know what to expect from checkout to delivery.",
                 },
                 {
                   icon: <FaCode className="h-4 w-4 text-emerald-700" />,
@@ -179,8 +176,8 @@ export default function AboutPage() {
                   >
                     <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-gradient-to-br from-white to-slate-50">
                       <Image
-                        src="/bag-wom-aboutPage-removebg-preview.png"
-                        alt="Ecommerce Store bag showcase"
+                        src="/mens-passport-wallet-open.jpeg"
+                        alt="Open grey men's passport travel wallet with card slots"
                         fill
                         priority
                         sizes="(max-width: 1024px) 90vw, 40vw"
@@ -190,10 +187,10 @@ export default function AboutPage() {
 
                     <div className="mt-3 flex items-center justify-between gap-2">
                       <span className="rounded-full bg-emerald-50 px-3 py-1 text-[11px] font-semibold text-emerald-700">
-                        Premium daily-carry
+                        Passport organizer
                       </span>
                       <span className="text-[11px] font-medium text-slate-600">
-                        Ecommerce Store
+                        ZB Store
                       </span>
                     </div>
                   </motion.div>
@@ -218,8 +215,8 @@ export default function AboutPage() {
                   >
                     <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-gradient-to-br from-white to-slate-50">
                       <Image
-                        src="/bag-wom2-aboutPage-removebg-preview.png"
-                        alt="Ecommerce Store bag showcase 2"
+                        src="/mens-passport-wallet-hand.jpeg"
+                        alt="Grey passport wallet held in hand"
                         fill
                         priority
                         sizes="(max-width: 1024px) 70vw, 30vw"
@@ -229,7 +226,7 @@ export default function AboutPage() {
 
                     <div className="mt-3 flex items-center justify-between gap-2">
                       <span className="rounded-full bg-slate-100 px-3 py-1 text-[11px] font-semibold text-slate-700">
-                        Clean design
+                        Elastic closure
                       </span>
                       <span className="text-[11px] font-medium text-slate-600">
                         Pakistan-based
@@ -280,7 +277,7 @@ export default function AboutPage() {
             variants={cardVariant}
             className="text-xl font-extrabold tracking-tight text-slate-900"
           >
-            What you can expect from Ecommerce Store
+            What you can expect from ZB Store
           </motion.h2>
 
           <div className="mt-3 grid gap-4 text-sm text-slate-700 md:grid-cols-2">
@@ -292,7 +289,7 @@ export default function AboutPage() {
                 </h3>
               </div>
               <ul className="list-disc space-y-1 pl-5 text-xs sm:text-sm text-slate-600">
-                <li>Clear bag photos and simple descriptions.</li>
+                <li>Clear wallet photos and useful product details.</li>
                 <li>Cash on Delivery and EasyPaisa options.</li>
                 <li>We confirm address & phone to avoid delivery issues.</li>
               </ul>
@@ -317,8 +314,8 @@ export default function AboutPage() {
             variants={cardVariant}
             className="pt-2 text-sm text-slate-600"
           >
-            We’re building Ecommerce Store with a simple goal: when you buy a bag from us,
-            you should feel confident using it daily — and comfortable ordering
+            We’re building ZB Store with a simple goal: when you buy a wallet from us,
+            you should feel confident carrying it on your travels — and comfortable ordering
             again.
           </motion.p>
 
@@ -328,7 +325,7 @@ export default function AboutPage() {
               className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-slate-900 to-slate-700 px-6 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:from-slate-800 hover:to-slate-600 hover:shadow-md active:scale-[0.98]"
             >
               <HiSparkles className="h-4 w-4" />
-              <span>Browse bags</span>
+              <span>Browse wallets</span>
             </Link>
           </motion.div>
         </div>

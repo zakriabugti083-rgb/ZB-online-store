@@ -26,7 +26,7 @@ type Item = {
 };
 
 export default function PolicyPageClient() {
-  // ✅ Ecommerce Store palette (edit these 6 values to match your exact brand colors)
+  // ✅ ZB Store palette (edit these 6 values to match your exact brand colors)
   const palette = useMemo(
     () => ({
       bg: "#0B0F19", // deep navy/black
@@ -92,7 +92,7 @@ export default function PolicyPageClient() {
       icon: <Truck className="h-5 w-5" />,
       points: [
         "Return or exchange shipping costs will be borne by the customer.",
-        "If the item is incorrect or defective from our side, Ecommerce Store will cover the shipping cost.",
+        "If the item is incorrect or defective from our side, ZB Store will cover the shipping cost.",
         "We are not responsible for items lost during return shipment.",
       ],
     },
@@ -102,7 +102,7 @@ export default function PolicyPageClient() {
       icon: <SearchCheck className="h-5 w-5" />,
       points: [
         "All returned or exchanged items will be inspected upon arrival.",
-        "Ecommerce Store reserves the right to approve or reject any return or exchange request.",
+        "ZB Store reserves the right to approve or reject any return or exchange request.",
       ],
     },
   ];
@@ -189,7 +189,7 @@ export default function PolicyPageClient() {
           <div className="flex flex-col gap-5 sm:gap-6">
             <div className="inline-flex w-fit items-center gap-2 rounded-full border border-[color:var(--adz-border)] bg-black/20 px-4 py-2 text-xs sm:text-sm">
               <Sparkles className="h-4 w-4" />
-              Ecommerce Store • Customer Care
+              ZB Store • Customer Care
             </div>
 
             <div>
@@ -197,7 +197,7 @@ export default function PolicyPageClient() {
                 Return & Exchange Policy
               </h1>
               <p className="mt-3 max-w-2xl text-sm sm:text-base text-[color:var(--adz-muted)]">
-                At Ecommerce Store, customer satisfaction is important to us.
+                At ZB Store, customer satisfaction is important to us.
                 Please read the following policy carefully before placing your order.
               </p>
             </div>
@@ -408,7 +408,7 @@ export default function PolicyPageClient() {
 
         {/* Footer */}
         <div className="mt-10 text-center text-xs text-[color:var(--adz-muted)]">
-          © {new Date().getFullYear()} Ecommerce Store. All rights reserved.
+          © {new Date().getFullYear()} ZB Store. All rights reserved.
         </div>
       </main>
     </div>

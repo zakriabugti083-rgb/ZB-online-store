@@ -113,7 +113,7 @@ export default async function OrdersPage() {
   return (
     <main className="space-y-6">
       <section className="relative overflow-hidden rounded-3xl border border-slate-200/70 bg-white/70 p-5 shadow-sm backdrop-blur sm:p-6">
-        {/* soft background like Ecommerce Store hero */}
+        {/* soft background like ZB Store hero */}
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute -left-24 -top-24 h-64 w-64 rounded-full bg-slate-200/50 blur-3xl" />
           <div className="absolute -right-24 -bottom-24 h-64 w-64 rounded-full bg-emerald-200/40 blur-3xl" />

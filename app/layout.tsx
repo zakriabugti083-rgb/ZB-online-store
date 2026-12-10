@@ -9,14 +9,14 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: {
-    default: "Ecommerce Store",
-    template: "%s • Ecommerce Store",
+    default: "ZB Store",
+    template: "%s • ZB Store",
   },
-  description: "Ecommerce Store — premium essentials, simple shopping.",
-  applicationName: "Ecommerce Store",
+  description: "ZB Store — premium essentials, simple shopping.",
+  applicationName: "ZB Store",
   keywords: [
-    "Ecommerce Store",
-    "Ecommerce Store",
+    "ZB Store",
+    "ZB Store",
     "Bags",
     "Backpacks",
     "Wallets",
@@ -26,28 +26,28 @@ export const metadata: Metadata = {
   ],
   metadataBase: siteUrl(process.env.NEXT_PUBLIC_SITE_URL), // change to your real domain later
   icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon.ico",
-    apple: "/apple-touch-icon.png", // optional (add in /public if you want)
+    icon: "/zb-logo.png",
+    shortcut: "/zb-logo.png",
+    apple: "/zb-logo.png", // optional (add in /public if you want)
   },
   openGraph: {
-    title: "Ecommerce Store",
-    description: "Ecommerce Store — premium essentials, simple shopping.",
+    title: "ZB Store",
+    description: "ZB Store — premium essentials, simple shopping.",
     type: "website",
-    siteName: "Ecommerce Store",
+    siteName: "ZB Store",
     images: [
       {
         url: "/og.png", // optional (add in /public if you want)
         width: 1200,
         height: 630,
-        alt: "Ecommerce Store",
+        alt: "ZB Store",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ecommerce Store",
-    description: "Ecommerce Store — premium essentials, simple shopping.",
+    title: "ZB Store",
+    description: "ZB Store — premium essentials, simple shopping.",
     images: ["/og.png"], // optional
   },
 };

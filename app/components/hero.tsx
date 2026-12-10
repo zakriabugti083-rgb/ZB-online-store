@@ -19,10 +19,10 @@ export function Hero() {
             <span>COD & EasyPaisa · Across Pakistan</span>
           </p>
           <h1 className="store-hero-title mx-auto mt-5 max-w-2xl text-3xl font-extrabold leading-[1.12] tracking-tight text-slate-900 sm:text-4xl lg:text-5xl xl:text-6xl">
-            Premium bags that match your <span className="text-emerald-700">daily style.</span>
+            Welcome to <span className="text-emerald-700">ZB Store.</span>
           </h1>
           <p className="store-hero-description mx-auto mt-5 max-w-lg text-sm leading-7 text-slate-600 sm:text-base lg:mx-0">
-            <span className="store-hero-description-full">Ecommerce Store brings clean designs, trusted delivery, and simple checkout.
+            <span className="store-hero-description-full">ZB Store brings clean designs, trusted delivery, and simple checkout.
             Shop confidently with Cash on Delivery or EasyPaisa upload verification.</span>
             <span className="store-hero-description-compact">Clean designs, trusted delivery, and easy checkout across Pakistan.</span>
           </p>
@@ -35,7 +35,7 @@ export function Hero() {
         </div>
         <div className="store-hero-image mx-auto w-full max-w-[280px] sm:max-w-sm lg:max-w-md">
           <div className="store-hero-image-frame relative aspect-[4/3] overflow-hidden rounded-2xl border border-white bg-white/70 shadow-sm sm:aspect-square sm:rounded-3xl">
-            <Image src="/hero-bag.png" alt="Handbag styled with an everyday outfit" fill priority sizes="(min-width: 1024px) 40vw, (min-width: 600px) and (max-height: 600px) and (orientation: landscape) 32vw, (min-width: 640px) 384px, 280px" className="object-contain p-4 sm:p-6" />
+            <Image src="/zb-logo.png" alt="ZB Store logo" fill priority sizes="(min-width: 1024px) 40vw, (min-width: 600px) and (max-height: 600px) and (orientation: landscape) 32vw, (min-width: 640px) 384px, 280px" className="object-contain p-4 sm:p-6" />
           </div>
         </div>
       </div>

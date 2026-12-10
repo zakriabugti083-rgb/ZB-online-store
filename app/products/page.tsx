@@ -71,7 +71,7 @@
 //                 All bags
 //               </h1>
 //               <p className="text-xs text-slate-600 sm:text-sm">
-//                 Explore Ecommerce Store — premium everyday styles, trusted delivery,
+//                 Explore ZB Store — premium everyday styles, trusted delivery,
 //                 and easy checkout.
 //               </p>
 //             </div>
@@ -175,7 +175,7 @@ export default async function ProductsPage() {
                 All bags
               </h1>
               <p className="text-xs text-slate-600 sm:text-sm">
-                Explore Ecommerce Store — premium everyday styles, trusted delivery,
+                Explore ZB Store — premium everyday styles, trusted delivery,
                 and easy checkout.
               </p>
             </div>
