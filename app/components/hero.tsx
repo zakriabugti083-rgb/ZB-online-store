@@ -5,7 +5,7 @@ import { HiOutlineShoppingBag } from "react-icons/hi2";
 
 const benefits = [
   { title: "Cash on Delivery", description: "Pay at your doorstep. Simple and trusted for first-time buyers.", icon: FaMoneyBillWave },
-  { title: "EasyPaisa", description: "Upload your payment screenshot at checkout for verification.", icon: FaMoneyBillWave },
+  { title: "EasyPaisa", description: "Upload your payment screenshot at checkout for verification. EasyPaisa: 03352166640.", icon: FaMoneyBillWave },
   { title: "Returns support", description: "Straightforward communication for exchanges and returns.", icon: FaUndoAlt },
 ];
 
