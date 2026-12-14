@@ -236,12 +236,14 @@ type Product = {
 type Props = {
   products: Product[];
   title?: string;
+  showTitle?: boolean;
   showCategories?: boolean;
 };
 
 export function ProductsGrid({
   products,
   title = "All Products",
+  showTitle = true,
   showCategories = true,
 }: Props) {
   const [activeTag, setActiveTag] = useState<string>("all");
@@ -267,7 +269,7 @@ export function ProductsGrid({
     <section className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900">{title}</h1>
+          {showTitle && <h1 className="text-2xl font-bold text-slate-900">{title}</h1>}
 
           {/* ✅ Hide helper text when showCategories is false */}
           {showCategories && (

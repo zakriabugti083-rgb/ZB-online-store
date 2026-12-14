@@ -219,6 +219,7 @@ export default async function HomePage() {
           <ProductsGrid
             products={latestPlain}
             title="Latest arrivals"
+            showTitle={false}
             showCategories={false}
           />
         )}
