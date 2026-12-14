@@ -7,7 +7,6 @@ import { motion, type Variants } from "framer-motion";
 import {
   FaSearch,
   FaTruck,
-  FaCode,
   FaHandshake,
   FaUserFriends,
 } from "react-icons/fa";
@@ -81,28 +80,22 @@ export default function AboutPage() {
               variants={cardVariant}
               className="max-w-2xl text-sm text-slate-600 sm:text-base"
             >
-              ZB Store is a Pakistan-based store for practical travel essentials. Our men's grey passport travel wallet keeps passports, cards, and travel documents organized with a secure elastic closure and multiple interior slots.
+              ZB Store is a Pakistan-based online store for modern men's everyday accessories and gifting. From stylish crossbody bags and classic leather wallets to premium gift combo sets, we bring practical, high-quality designs straight to your doorstep.
             </motion.p>
 
-            <div className="mt-6 grid gap-6 md:grid-cols-3 lg:grid-cols-1">
+            <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-1">
               {[
                 {
                   icon: <FaSearch className="h-4 w-4 text-emerald-700" />,
                   label: "Selection",
-                  title: "Men's passport travel wallet",
-                  body: "Keep a passport, cards, and travel documents together in one compact grey wallet with multiple interior slots and an elastic closure.",
+                  title: "Gift Combos, Bags & Wallets",
+                  body: "Explore our curated collection of men's gift combo sets, everyday crossbody bags, and sleek leather wallets designed for style and durability.",
                 },
                 {
                   icon: <FaTruck className="h-4 w-4 text-emerald-700" />,
                   label: "Delivery",
                   title: "Packed & shipped with care",
-                  body: "We pack each wallet carefully and send clear delivery updates, so you know what to expect from checkout to delivery.",
-                },
-                {
-                  icon: <FaCode className="h-4 w-4 text-emerald-700" />,
-                  label: "Platform",
-                  title: "Built with modern tools",
-                  body: "Our store is built with Next.js, Prisma, PostgreSQL, and Supabase — to manage products, orders, and images reliably.",
+                  body: "We pack each order carefully and send clear delivery updates, so you know what to expect from checkout to delivery.",
                 },
               ].map((card) => (
                 <motion.div
@@ -289,7 +282,7 @@ export default function AboutPage() {
                 </h3>
               </div>
               <ul className="list-disc space-y-1 pl-5 text-xs sm:text-sm text-slate-600">
-                <li>Clear wallet photos and useful product details.</li>
+                <li>Clear product photos and useful details.</li>
                 <li>Cash on Delivery and EasyPaisa options.</li>
                 <li>We confirm address & phone to avoid delivery issues.</li>
               </ul>
@@ -314,9 +307,8 @@ export default function AboutPage() {
             variants={cardVariant}
             className="pt-2 text-sm text-slate-600"
           >
-            We’re building ZB Store with a simple goal: when you buy a wallet from us,
-            you should feel confident carrying it on your travels — and comfortable ordering
-            again.
+            We’re building ZB Store with a simple goal: make it easy to find practical,
+            well-designed accessories and gifts, and feel confident ordering again.
           </motion.p>
 
           <motion.div variants={cardVariant} className="pt-3">
@@ -325,7 +317,7 @@ export default function AboutPage() {
               className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-slate-900 to-slate-700 px-6 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:from-slate-800 hover:to-slate-600 hover:shadow-md active:scale-[0.98]"
             >
               <HiSparkles className="h-4 w-4" />
-              <span>Browse wallets</span>
+              <span>Explore products</span>
             </Link>
           </motion.div>
         </div>
