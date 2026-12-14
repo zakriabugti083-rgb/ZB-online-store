@@ -169,8 +169,8 @@ export default function AboutPage() {
                   >
                     <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-gradient-to-br from-white to-slate-50">
                       <Image
-                        src="/mens-passport-wallet-open.jpeg"
-                        alt="Open grey men's passport travel wallet with card slots"
+                        src="/about-crossbody-bag.webp"
+                        alt="Men's crossbody bag worn over the shoulder"
                         fill
                         priority
                         sizes="(max-width: 1024px) 90vw, 40vw"
@@ -180,10 +180,10 @@ export default function AboutPage() {
 
                     <div className="mt-3 flex items-center justify-between gap-2">
                       <span className="rounded-full bg-emerald-50 px-3 py-1 text-[11px] font-semibold text-emerald-700">
-                        Passport organizer
+                        Gift Combos
                       </span>
                       <span className="text-[11px] font-medium text-slate-600">
-                        ZB Store
+                        Crossbody Bags
                       </span>
                     </div>
                   </motion.div>
@@ -208,8 +208,8 @@ export default function AboutPage() {
                   >
                     <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-gradient-to-br from-white to-slate-50">
                       <Image
-                        src="/mens-passport-wallet-hand.jpeg"
-                        alt="Grey passport wallet held in hand"
+                        src="/about-mens-gift-combo.webp"
+                        alt="Men's gift combo set with a watch and accessories"
                         fill
                         priority
                         sizes="(max-width: 1024px) 70vw, 30vw"
@@ -219,7 +219,7 @@ export default function AboutPage() {
 
                     <div className="mt-3 flex items-center justify-between gap-2">
                       <span className="rounded-full bg-slate-100 px-3 py-1 text-[11px] font-semibold text-slate-700">
-                        Elastic closure
+                        Leather Wallets
                       </span>
                       <span className="text-[11px] font-medium text-slate-600">
                         Pakistan-based
