@@ -110,7 +110,7 @@ export function Navbar() {
       "group relative inline-flex items-center gap-2 rounded-full px-3 py-2.5 text-sm font-medium transition-all",
       "w-full justify-start xl:w-auto xl:justify-center",
         active
-        ? "bg-white text-[#102a25] shadow-sm"
+        ? "bg-white text-[#15243a] shadow-sm"
         : "text-white/75 hover:bg-white/10 hover:text-white",
     ].join(" ");
 
@@ -118,7 +118,7 @@ export function Navbar() {
     "inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-2.5 text-sm font-semibold text-white shadow-sm backdrop-blur transition-all hover:bg-white/10 hover:shadow-md active:scale-[0.98]";
 
   const primaryButton =
-    "inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#d8bc77] to-[#c2a25b] px-3 py-2.5 text-sm font-bold text-[#142923] shadow-sm transition-all hover:from-[#e4cc8c] hover:to-[#d4b56b] hover:shadow-md active:scale-[0.98]";
+    "inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#c9ad72] to-[#ad925d] px-3 py-2.5 text-sm font-bold text-[#17283e] shadow-sm transition-all hover:from-[#dfc98f] hover:to-[#c0a56e] hover:shadow-md active:scale-[0.98]";
 
   // ✅ Load cart count (guest + logged-in)
   const loadCartCount = async () => {
@@ -176,7 +176,7 @@ export function Navbar() {
 
   return (
     <>
-    <header className="store-header sticky top-0 z-50 w-full border-b border-white/10 bg-[#102a25] text-white shadow-md">
+    <header className="store-header sticky top-0 z-50 w-full border-b border-white/10 bg-[#15243a] text-white shadow-md">
       {/* subtle top glow */}
       <div className="pointer-events-none absolute inset-x-0 -top-24 h-40 bg-gradient-to-b from-emerald-300/10 to-transparent" />
 
@@ -194,7 +194,7 @@ export function Navbar() {
           </div>
           <div className="min-w-0 leading-tight">
             <p className="text-sm sm:text-lg font-extrabold tracking-tight">
-              ZB <span className="text-[#d8c99f]">Store</span>
+              ZB <span className="text-[#dbc99d]">Store</span>
             </p>
             <p className="store-tagline hidden text-xs text-slate-500 md:block">
               Premium essentials • simple shopping
@@ -293,7 +293,7 @@ export function Navbar() {
       </div>
 
       {mobileOpen && (
-        <div id="mobile-navigation" ref={menuPanel} className="store-mobile-menu absolute inset-x-0 top-full z-50 max-h-[calc(100dvh-5rem)] overflow-y-auto border-b border-white/10 bg-[#102a25] p-4 shadow-xl xl:hidden">
+        <div id="mobile-navigation" ref={menuPanel} className="store-mobile-menu absolute inset-x-0 top-full z-50 max-h-[calc(100dvh-5rem)] overflow-y-auto border-b border-white/10 bg-[#15243a] p-4 shadow-xl xl:hidden">
           <div className="mx-auto max-w-7xl sm:px-2 lg:px-4">
             {/* ✅ Links INSIDE mobile drawer */}
             <div className="store-mobile-links flex flex-col gap-1">

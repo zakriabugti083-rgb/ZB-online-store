@@ -23,7 +23,7 @@ const PORTFOLIO_URL = "https://www.salmandeveloper.xyz/";
 
 export function Footer() {
   return (
-    <footer className="mt-8 w-full border-t border-white/10 bg-[#102a25] text-white">
+    <footer className="mt-8 w-full border-t border-white/10 bg-[#15243a] text-white">
       {/* subtle top glow */}
       <div className="pointer-events-none relative h-10 w-full overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-emerald-300/10 to-transparent" />
@@ -34,7 +34,7 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-3">
             <p className="text-lg font-extrabold tracking-tight text-white">
-              ZB <span className="text-[#d8c99f]">Store</span>
+              ZB <span className="text-[#dbc99d]">Store</span>
             </p>
             <p className="max-w-sm text-sm leading-relaxed text-white/70">
               Premium essentials with simple shopping — trusted orders, clear communication,
@@ -172,7 +172,7 @@ export function Footer() {
               href={PORTFOLIO_URL}
               target="_blank"
               rel="noreferrer"
-              className="font-semibold text-white/80 hover:text-[#e0c77f] hover:underline underline-offset-4 transition-colors"
+              className="font-semibold text-white/80 hover:text-[#dfc98f] hover:underline underline-offset-4 transition-colors"
             >
               Salman Developer
             </a>

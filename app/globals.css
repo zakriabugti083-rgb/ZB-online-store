@@ -3,12 +3,12 @@
 /* ZB Store's warm, premium retail palette */
 :root {
   color-scheme: light;
-  --zb-forest: #102a25;
-  --zb-forest-soft: #173a31;
-  --zb-ink: #1b302b;
-  --zb-paper: #f6f3ec;
-  --zb-gold: #d2b66f;
-  --zb-line: #e6e0d3;
+  --zb-forest: #15243a;
+  --zb-forest-soft: #1d3552;
+  --zb-ink: #1b2938;
+  --zb-paper: #f5f5f2;
+  --zb-gold: #c9ad72;
+  --zb-line: #e3e5e8;
 }
 
 /* Shared responsive foundations. Contain content, not the page viewport. */
@@ -20,7 +20,7 @@ body { overflow-wrap: break-word; background: var(--zb-paper); color: var(--zb-i
   outline: 2px solid var(--zb-gold);
   outline-offset: 3px;
 }
-::selection { background: #d2b66f55; color: #102a25; }
+::selection { background: #c9ad7255; color: #15243a; }
 @media (max-width: 639px) {
   .store-content :where(input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), select, textarea) { font-size: 16px; }
   footer a { display: inline-block; padding-block: 0.25rem; }
