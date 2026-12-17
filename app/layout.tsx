@@ -62,7 +62,7 @@ export default function RootLayout({
   }
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className="flex min-h-dvh flex-col bg-[#f5f5f2] text-[#1b2938] antialiased">
+      <body className="flex min-h-dvh flex-col bg-[#e9e7e0] text-[#1b2938] antialiased">
         <AuthProvider>
           {/* Sticky Navbar lives outside the main container */}
           <Navbar />

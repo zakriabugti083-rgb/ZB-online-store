@@ -118,7 +118,7 @@ export function Navbar() {
     "inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-2.5 text-sm font-semibold text-white shadow-sm backdrop-blur transition-all hover:bg-white/10 hover:shadow-md active:scale-[0.98]";
 
   const primaryButton =
-    "inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#c9ad72] to-[#ad925d] px-3 py-2.5 text-sm font-bold text-[#17283e] shadow-sm transition-all hover:from-[#dfc98f] hover:to-[#c0a56e] hover:shadow-md active:scale-[0.98]";
+    "inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#b89558] to-[#ad925d] px-3 py-2.5 text-sm font-bold text-[#17283e] shadow-sm transition-all hover:from-[#cbb276] hover:to-[#c0a56e] hover:shadow-md active:scale-[0.98]";
 
   // ✅ Load cart count (guest + logged-in)
   const loadCartCount = async () => {
@@ -194,7 +194,7 @@ export function Navbar() {
           </div>
           <div className="min-w-0 leading-tight">
             <p className="text-sm sm:text-lg font-extrabold tracking-tight">
-              ZB <span className="text-[#dbc99d]">Store</span>
+              ZB <span className="text-[#c6ad78]">Store</span>
             </p>
             <p className="store-tagline hidden text-xs text-slate-500 md:block">
               Premium essentials • simple shopping
