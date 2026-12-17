@@ -1,14 +1,26 @@
 @import "tailwindcss";
 
+/* ZB Store's warm, premium retail palette */
+:root {
+  color-scheme: light;
+  --zb-forest: #102a25;
+  --zb-forest-soft: #173a31;
+  --zb-ink: #1b302b;
+  --zb-paper: #f6f3ec;
+  --zb-gold: #d2b66f;
+  --zb-line: #e6e0d3;
+}
+
 /* Shared responsive foundations. Contain content, not the page viewport. */
 html { scroll-padding-top: 6rem; }
-body { overflow-wrap: break-word; }
+body { overflow-wrap: break-word; background: var(--zb-paper); color: var(--zb-ink); }
 .store-content :where(.grid, .flex) > * { min-width: 0; }
 .store-content :where(input, select, textarea) { max-width: 100%; }
 :where(a, button, input, select, textarea):focus-visible {
-  outline: 2px solid #047857;
+  outline: 2px solid var(--zb-gold);
   outline-offset: 3px;
 }
+::selection { background: #d2b66f55; color: #102a25; }
 @media (max-width: 639px) {
   .store-content :where(input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), select, textarea) { font-size: 16px; }
   footer a { display: inline-block; padding-block: 0.25rem; }
@@ -64,3 +76,4 @@ body { overflow-wrap: break-word; }
 @media (orientation: landscape) and (min-width: 480px) and (max-width: 700px) and (max-height: 600px) {
   .store-hero-actions > a { padding-inline: 0.75rem; font-size: 0.8125rem; }
 }
+

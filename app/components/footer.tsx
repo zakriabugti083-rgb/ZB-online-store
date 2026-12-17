@@ -23,27 +23,27 @@ const PORTFOLIO_URL = "https://www.salmandeveloper.xyz/";
 
 export function Footer() {
   return (
-    <footer className="mt-8 w-full border-t border-slate-200/70 bg-white/60 backdrop-blur">
+    <footer className="mt-8 w-full border-t border-white/10 bg-[#102a25] text-white">
       {/* subtle top glow */}
       <div className="pointer-events-none relative h-10 w-full overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-b from-slate-200/60 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-b from-emerald-300/10 to-transparent" />
       </div>
 
       <div className="mx-auto max-w-7xl px-4 pb-8 sm:px-6 lg:px-8">
         <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
           {/* Brand */}
           <div className="space-y-3">
-            <p className="text-lg font-extrabold tracking-tight text-slate-900">
-              ZB <span className="text-slate-500">Store</span>
+            <p className="text-lg font-extrabold tracking-tight text-white">
+              ZB <span className="text-[#d8c99f]">Store</span>
             </p>
-            <p className="max-w-sm text-sm leading-relaxed text-slate-600">
+            <p className="max-w-sm text-sm leading-relaxed text-white/70">
               Premium essentials with simple shopping — trusted orders, clear communication,
               and fast support across Pakistan.
             </p>
 
             {/* Social */}
             <div className="pt-2">
-              <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+              <p className="text-xs font-semibold uppercase tracking-wide text-white/55">
                 Connect with us
               </p>
               <div className="mt-2 flex items-center gap-3">
@@ -52,7 +52,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="Visit our Facebook page"
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white/70 text-slate-800 shadow-sm backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-95"
+                  className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/5 text-white shadow-sm backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:bg-white/10 hover:shadow-md active:scale-95"
                 >
                   <FaFacebook className="h-4 w-4" />
                 </a>
@@ -62,7 +62,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="Visit our Instagram profile"
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white/70 text-slate-800 shadow-sm backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-95"
+                  className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/5 text-white shadow-sm backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:bg-white/10 hover:shadow-md active:scale-95"
                 >
                   <FaInstagram className="h-4 w-4" />
                 </a>
@@ -72,7 +72,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="Visit our TikTok profile"
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white/70 text-slate-800 shadow-sm backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-95"
+                  className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/5 text-white shadow-sm backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:bg-white/10 hover:shadow-md active:scale-95"
                 >
                   <FaTiktok className="h-4 w-4" />
                 </a>
@@ -82,7 +82,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="Chat with us on WhatsApp"
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white/70 text-slate-800 shadow-sm backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-95"
+                  className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/5 text-white shadow-sm backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:bg-white/10 hover:shadow-md active:scale-95"
                 >
                   <FaWhatsapp className="h-4 w-4" />
                 </a>
@@ -91,9 +91,9 @@ export function Footer() {
           </div>
 
           {/* Links */}
-          <div className="grid min-w-0 grid-cols-2 gap-6 text-sm text-slate-700 sm:grid-cols-3">
+          <div className="grid min-w-0 grid-cols-2 gap-6 text-sm text-white/75 sm:grid-cols-3">
             <div className="space-y-2">
-              <p className="font-semibold text-slate-900">Shop</p>
+              <p className="font-semibold text-white">Shop</p>
               <ul className="space-y-1">
                 <li>
                   <Link href="/products" className="text-slate-600 hover:text-slate-900 transition-colors">
@@ -114,7 +114,7 @@ export function Footer() {
             </div>
 
             <div className="space-y-2">
-              <p className="font-semibold text-slate-900">Company</p>
+              <p className="font-semibold text-white">Company</p>
               <ul className="space-y-1">
                 <li>
                   <Link href="/about" className="text-slate-600 hover:text-slate-900 transition-colors">
@@ -130,7 +130,7 @@ export function Footer() {
             </div>
 
             <div className="col-span-2 min-w-0 space-y-2 break-words sm:col-span-1">
-              <p className="font-semibold text-slate-900">Support</p>
+              <p className="font-semibold text-white">Support</p>
               <ul className="space-y-1">
                 <li>
   <Link
@@ -163,8 +163,8 @@ export function Footer() {
       </div>
 
       {/* Bottom bar */}
-      <div className="border-t border-slate-200/70 bg-white/50">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-4 text-xs text-slate-500 text-center sm:flex-row sm:px-6 sm:text-left lg:px-8">
+      <div className="border-t border-white/10 bg-black/10">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-4 text-xs text-white/55 text-center sm:flex-row sm:px-6 sm:text-left lg:px-8">
           <p>© {new Date().getFullYear()} ZB Store. All rights reserved.</p>
           <p className="text-center">
             Built by{" "}
@@ -172,7 +172,7 @@ export function Footer() {
               href={PORTFOLIO_URL}
               target="_blank"
               rel="noreferrer"
-              className="font-semibold text-slate-700 hover:text-slate-900 hover:underline underline-offset-4 transition-colors"
+              className="font-semibold text-white/80 hover:text-[#e0c77f] hover:underline underline-offset-4 transition-colors"
             >
               Salman Developer
             </a>
@@ -183,3 +183,4 @@ export function Footer() {
     </footer>
   );
 }
+

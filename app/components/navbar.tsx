@@ -109,16 +109,16 @@ export function Navbar() {
     [
       "group relative inline-flex items-center gap-2 rounded-full px-3 py-2.5 text-sm font-medium transition-all",
       "w-full justify-start xl:w-auto xl:justify-center",
-      active
-        ? "bg-slate-900 text-white shadow-sm"
-        : "text-slate-700 hover:bg-slate-100 hover:text-slate-900",
+        active
+        ? "bg-white text-[#102a25] shadow-sm"
+        : "text-white/75 hover:bg-white/10 hover:text-white",
     ].join(" ");
 
   const pillButton =
-    "inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full border border-slate-200 bg-white/70 px-3 py-2.5 text-sm font-semibold text-slate-800 shadow-sm backdrop-blur transition-all hover:bg-white hover:shadow-md active:scale-[0.98]";
+    "inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-2.5 text-sm font-semibold text-white shadow-sm backdrop-blur transition-all hover:bg-white/10 hover:shadow-md active:scale-[0.98]";
 
   const primaryButton =
-    "inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-slate-900 to-slate-700 px-3 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:from-slate-800 hover:to-slate-600 hover:shadow-md active:scale-[0.98]";
+    "inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#d8bc77] to-[#c2a25b] px-3 py-2.5 text-sm font-bold text-[#142923] shadow-sm transition-all hover:from-[#e4cc8c] hover:to-[#d4b56b] hover:shadow-md active:scale-[0.98]";
 
   // ✅ Load cart count (guest + logged-in)
   const loadCartCount = async () => {
@@ -176,9 +176,9 @@ export function Navbar() {
 
   return (
     <>
-    <header className="store-header sticky top-0 z-50 w-full border-b border-slate-200/80 bg-white text-slate-900 shadow-sm">
+    <header className="store-header sticky top-0 z-50 w-full border-b border-white/10 bg-[#102a25] text-white shadow-md">
       {/* subtle top glow */}
-      <div className="pointer-events-none absolute inset-x-0 -top-24 h-40 bg-gradient-to-b from-slate-200/60 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 -top-24 h-40 bg-gradient-to-b from-emerald-300/10 to-transparent" />
 
       <div className="store-header-row relative mx-auto flex h-18 max-w-7xl items-center justify-between gap-2 px-4 sm:h-20 sm:gap-4 sm:px-6 lg:px-8">
         {/* Brand */}
@@ -194,7 +194,7 @@ export function Navbar() {
           </div>
           <div className="min-w-0 leading-tight">
             <p className="text-sm sm:text-lg font-extrabold tracking-tight">
-              ZB <span className="text-slate-500">Store</span>
+              ZB <span className="text-[#d8c99f]">Store</span>
             </p>
             <p className="store-tagline hidden text-xs text-slate-500 md:block">
               Premium essentials • simple shopping
@@ -242,7 +242,7 @@ export function Navbar() {
           {isAdmin && (
             <Link
               href="/admin"
-              className="hidden xl:inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full border border-slate-900/20 bg-slate-900/5 px-3 py-2.5 text-sm font-bold text-slate-900 transition-all hover:bg-slate-900/10"
+              className="hidden xl:inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-2.5 text-sm font-bold text-white transition-all hover:bg-white/10"
             >
               <MdAdminPanelSettings className="h-4 w-4" />
               <span>Admin</span>
@@ -285,7 +285,7 @@ export function Navbar() {
             aria-expanded={mobileOpen}
             aria-controls="mobile-navigation"
             onClick={() => setMobileOpen((v) => !v)}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white/70 shadow-sm backdrop-blur transition-all hover:shadow-md active:scale-[0.98] xl:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-white/5 text-white shadow-sm backdrop-blur transition-all hover:bg-white/10 hover:shadow-md active:scale-[0.98] xl:hidden"
           >
             {mobileOpen ? <FiX className="h-5 w-5" /> : <FiMenu className="h-5 w-5" />}
           </button>
@@ -293,7 +293,7 @@ export function Navbar() {
       </div>
 
       {mobileOpen && (
-        <div id="mobile-navigation" ref={menuPanel} className="store-mobile-menu absolute inset-x-0 top-full z-50 max-h-[calc(100dvh-5rem)] overflow-y-auto border-b border-slate-200 bg-white p-4 shadow-xl xl:hidden">
+        <div id="mobile-navigation" ref={menuPanel} className="store-mobile-menu absolute inset-x-0 top-full z-50 max-h-[calc(100dvh-5rem)] overflow-y-auto border-b border-white/10 bg-[#102a25] p-4 shadow-xl xl:hidden">
           <div className="mx-auto max-w-7xl sm:px-2 lg:px-4">
             {/* ✅ Links INSIDE mobile drawer */}
             <div className="store-mobile-links flex flex-col gap-1">
@@ -309,7 +309,7 @@ export function Navbar() {
               })}
             </div>
 
-            <div className="my-3 h-px w-full bg-slate-200" />
+            <div className="my-3 h-px w-full bg-white/10" />
 
             <div className="store-mobile-account flex flex-col gap-2">
               {/* ✅ Admin inside drawer (mobile) */}
@@ -344,7 +344,7 @@ export function Navbar() {
               )}
             </div>
 
-            <p className="mt-3 text-center text-[11px] text-slate-500">
+            <p className="mt-3 text-center text-[11px] text-white/60">
               {status === "authenticated" ? (
                 <span className="inline-flex items-center gap-1">
                   <FiUser className="h-3 w-3" /> {user?.name ?? "Account"}
@@ -357,7 +357,7 @@ export function Navbar() {
         </div>
       )}
     </header>
-    {mobileOpen && <button type="button" aria-label="Close navigation" tabIndex={-1} onClick={() => setMobileOpen(false)} className="fixed inset-0 z-40 bg-slate-950/30 xl:hidden" />}
+    {mobileOpen && <button type="button" aria-label="Close navigation" tabIndex={-1} onClick={() => setMobileOpen(false)} className="fixed inset-0 z-40 bg-slate-950/60 xl:hidden" />}
     </>
   );
 }
@@ -370,3 +370,4 @@ function CartBadge({ count }: { count: number }) {
       </span>
     );
 }
+
