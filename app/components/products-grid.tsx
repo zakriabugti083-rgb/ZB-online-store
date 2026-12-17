@@ -348,7 +348,7 @@ export function ProductsGrid({
                   delay: index * 0.03,
                   ease: "easeOut",
                 }}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-[#e3e5e8] bg-white shadow-sm transition-all duration-200 hover:-translate-y-1 hover:border-[#b89558] hover:shadow-xl"
+                className="group flex flex-col overflow-hidden rounded-2xl border border-[#e3e5e8] bg-white shadow-sm transition-all duration-200 hover:-translate-y-1 hover:border-[#177e75] hover:shadow-xl"
               >
                 {/* Product image */}
                 <Link href={`/products/${product.id}`} className="block">
@@ -369,7 +369,7 @@ export function ProductsGrid({
 
                     {product.stock <= 0 && <span className="absolute inset-x-0 bottom-0 bg-red-700 px-3 py-2 text-center text-xs font-bold tracking-wide text-white">OUT OF STOCK</span>}
                     {product.isFeatured && (
-                      <span className="absolute left-2 top-2 rounded-full bg-[#b89558] px-3 py-1 text-[10px] font-bold tracking-wide text-[#17283e] shadow-sm">
+                      <span className="absolute left-2 top-2 rounded-full bg-[#177e75] px-3 py-1 text-[10px] font-bold tracking-wide text-white shadow-sm">
                         FEATURED
                       </span>
                     )}

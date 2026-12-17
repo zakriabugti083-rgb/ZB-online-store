@@ -7,7 +7,7 @@
   --zb-forest-soft: #1d3552;
   --zb-ink: #1b2938;
   --zb-paper: #e9e7e0;
-  --zb-gold: #b89558;
+  --zb-gold: #177e75;
   --zb-line: #e3e5e8;
 }
 
@@ -20,7 +20,7 @@ body { overflow-wrap: break-word; background: var(--zb-paper); color: var(--zb-i
   outline: 2px solid var(--zb-gold);
   outline-offset: 3px;
 }
-::selection { background: #b8955855; color: #15243a; }
+::selection { background: #177e7555; color: #15243a; }
 @media (max-width: 639px) {
   .store-content :where(input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), select, textarea) { font-size: 16px; }
   footer a { display: inline-block; padding-block: 0.25rem; }

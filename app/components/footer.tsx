@@ -34,7 +34,7 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-3">
             <p className="text-lg font-extrabold tracking-tight text-white">
-              ZB <span className="text-[#c6ad78]">Store</span>
+              ZB <span className="text-[#58b9af]">Store</span>
             </p>
             <p className="max-w-sm text-sm leading-relaxed text-white/70">
               Premium essentials with simple shopping — trusted orders, clear communication,
@@ -172,7 +172,7 @@ export function Footer() {
               href={PORTFOLIO_URL}
               target="_blank"
               rel="noreferrer"
-              className="font-semibold text-white/80 hover:text-[#cbb276] hover:underline underline-offset-4 transition-colors"
+              className="font-semibold text-white/80 hover:text-[#26998f] hover:underline underline-offset-4 transition-colors"
             >
               Salman Developer
             </a>
