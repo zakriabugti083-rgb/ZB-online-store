@@ -34,8 +34,8 @@ export function Hero() {
           </div>
         </div>
         <div className="store-hero-image mx-auto w-full max-w-[280px] sm:max-w-sm lg:max-w-md">
-          <div className="store-hero-image-frame relative aspect-[4/3] overflow-hidden rounded-2xl border border-white/20 bg-[#e8e6df] shadow-2xl shadow-black/20 sm:aspect-square sm:rounded-3xl">
-            <Image src="/antitheft-crossbody-bag.jpeg" alt="Multicolor anti-theft crossbody bag" fill priority sizes="(min-width: 1024px) 40vw, (min-width: 600px) and (max-height: 600px) and (orientation: landscape) 32vw, (min-width: 640px) 384px, 280px" className="object-contain p-2 sm:p-3" />
+          <div className="store-hero-image-frame relative aspect-[4/3] overflow-hidden rounded-2xl border border-white/20 bg-[#05070a] shadow-2xl shadow-black/20 sm:aspect-square sm:rounded-3xl">
+            <Image src="/zb-logo.png" alt="ZB Store logo" fill priority sizes="(min-width: 1024px) 40vw, (min-width: 600px) and (max-height: 600px) and (orientation: landscape) 32vw, (min-width: 640px) 384px, 280px" className="object-contain p-0" />
           </div>
         </div>
       </div>
