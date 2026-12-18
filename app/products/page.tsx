@@ -68,7 +68,7 @@
 //             </span>
 //             <div>
 //               <h1 className="text-lg font-extrabold tracking-tight text-slate-900 sm:text-xl">
-//                 All bags
+//                 All products
 //               </h1>
 //               <p className="text-xs text-slate-600 sm:text-sm">
 //                 Explore ZB Store — premium everyday styles, trusted delivery,
@@ -83,7 +83,7 @@
 //               <span className="font-semibold text-emerald-700">
 //                 {plainProducts.length}
 //               </span>{" "}
-//               bags
+//               products
 //             </p>
 //           )}
 //         </div>
@@ -172,7 +172,7 @@ export default async function ProductsPage() {
             </span>
             <div>
               <h1 className="text-lg font-extrabold tracking-tight text-slate-900 sm:text-xl">
-                All bags
+                All products
               </h1>
               <p className="text-xs text-slate-600 sm:text-sm">
                 Explore ZB Store — premium everyday styles, trusted delivery,
@@ -187,7 +187,7 @@ export default async function ProductsPage() {
               <span className="font-semibold text-emerald-700">
                 {plainProducts.length}
               </span>{" "}
-              bags
+              products
             </p>
           )}
         </div>
