@@ -26,7 +26,7 @@ const EASE_IN_OUT: [number, number, number, number] = [0.65, 0, 0.35, 1];
 const BRAND = {
   name: "ZB Store",
   tagline: "Bags & lifestyle store",
-  logoSrc: "/zb-logo.png", // ✅ place in /public
+  productImageSrc: "/antitheft-crossbody-bag.jpeg", // ✅ place in /public
 };
 
 export default function RegisterPage() {
@@ -129,12 +129,12 @@ export default function RegisterPage() {
           >
             <div className="flex items-center justify-between gap-3">
               <div className="flex items-center gap-3">
-                <div className="relative h-11 w-11 overflow-hidden rounded-2xl border border-white/10 bg-white/5">
+                <div className="relative h-16 w-16 overflow-hidden rounded-2xl border border-white/10 bg-[#15243a]">
                   <Image
-                    src={BRAND.logoSrc}
-                    alt={BRAND.name}
+                    src={BRAND.productImageSrc}
+                    alt="Anti-Theft Crossbody Bag with Password Lock"
                     fill
-                    className="object-contain p-2"
+                    className="object-cover"
                     priority
                   />
                 </div>

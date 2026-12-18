@@ -93,12 +93,12 @@ function LoginPageInner() {
             {/* Logo + badge */}
             <div className="flex items-center justify-between gap-3">
               <div className="flex items-center gap-3">
-                <div className="relative h-11 w-11 overflow-hidden rounded-2xl border border-white/10 bg-white/5">
+                <div className="relative h-16 w-16 overflow-hidden rounded-2xl border border-white/10 bg-[#15243a]">
                   <Image
-                    src="/zb-logo.png"
-                    alt="ZB Store"
+                    src="/antitheft-crossbody-bag.jpeg"
+                    alt="Anti-Theft Crossbody Bag with Password Lock"
                     fill
-                    className="object-contain p-2"
+                    className="object-cover"
                     priority
                   />
                 </div>
